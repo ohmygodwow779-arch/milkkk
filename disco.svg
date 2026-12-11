@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B0764"/><stop offset="1" stop-color="#C026D3"/></linearGradient><radialGradient id="b" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#A78BFA"/></radialGradient></defs><rect width="400" height="240" rx="18" fill="url(#g)"/>
+<path d="M200 0V50" stroke="#F5D0FE" stroke-width="3"/>
+<circle cx="200" cy="115" r="65" fill="url(#b)"/>
+<g fill="none" stroke="#7E22CE" stroke-width="2"><ellipse cx="200" cy="115" rx="65" ry="22"/><ellipse cx="200" cy="115" rx="65" ry="44"/><ellipse cx="200" cy="115" rx="22" ry="65"/><ellipse cx="200" cy="115" rx="44" ry="65"/><path d="M135 115H265M200 50V180"/></g>
+<g fill="#FDE68A"><polygon points="90,60 94,72 106,72 96,79 100,91 90,84 80,91 84,79 74,72 86,72"/><polygon points="320,150 323,159 333,159 325,164 328,174 320,168 312,174 315,164 307,159 317,159"/><polygon points="340,50 342,56 348,56 343,60 345,66 340,62 335,66 337,60 332,56 338,56"/></g>
+<text x="200" y="226" text-anchor="middle" font-family="Arial" font-size="18" fill="#F5D0FE">DISCO</text></svg>

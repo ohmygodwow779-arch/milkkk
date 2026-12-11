@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C1D95"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs><rect width="400" height="240" rx="18" fill="url(#g)"/>
+<path d="M120 140V115a80 80 0 0 1 160 0v25" fill="none" stroke="#F5D0FE" stroke-width="14" stroke-linecap="round"/>
+<rect x="100" y="125" width="42" height="70" rx="16" fill="#F5D0FE"/><rect x="258" y="125" width="42" height="70" rx="16" fill="#F5D0FE"/>
+<rect x="110" y="140" width="22" height="40" rx="10" fill="#7E22CE"/><rect x="268" y="140" width="22" height="40" rx="10" fill="#7E22CE"/>
+<g fill="#FBCFE8" stroke="#FBCFE8" stroke-width="4"><circle cx="60" cy="70" r="9"/><path d="M69 70V30l18 6"/><circle cx="340" cy="85" r="9"/><path d="M349 85V45l18 6"/></g>
+<text x="200" y="226" text-anchor="middle" font-family="Arial" font-size="18" fill="#F5D0FE">MUSIC</text></svg>

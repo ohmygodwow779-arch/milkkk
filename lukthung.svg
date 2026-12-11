@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6D28D9"/><stop offset="1" stop-color="#F0ABFC"/></linearGradient></defs><rect width="400" height="240" rx="18" fill="url(#g)"/>
+<circle cx="310" cy="75" r="32" fill="#FDE68A"/>
+<path d="M0 150Q100 110 200 140T400 130V240H0Z" fill="#7E22CE"/>
+<path d="M0 185Q100 160 200 180T400 175V240H0Z" fill="#581C87"/>
+<g stroke="#FDE68A" stroke-width="3" fill="none"><path d="M40 205q4-25 14-35M60 205q4-25 14-35M80 205q4-25 14-35M100 205q4-25 14-35M120 205q4-25 14-35M280 205q4-25 14-35M300 205q4-25 14-35M320 205q4-25 14-35M340 205q4-25 14-35"/></g>
+<rect x="85" y="75" width="8" height="85" fill="#3B0764"/>
+<g fill="none" stroke="#3B0764" stroke-width="5"><path d="M89 78Q60 60 40 85M89 78Q70 50 55 55M89 78Q120 58 140 85M89 78Q110 50 125 55"/></g>
+<text x="200" y="228" text-anchor="middle" font-family="Arial" font-size="18" fill="#FAE8FF">LUK THUNG</text></svg>

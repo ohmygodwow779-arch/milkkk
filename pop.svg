@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C1D95"/><stop offset="1" stop-color="#C026D3"/></linearGradient></defs><rect width="400" height="240" rx="18" fill="url(#g)"/>
+<ellipse cx="200" cy="82" rx="32" ry="42" fill="#F5D0FE"/><path d="M176 62H224M174 82H226M178 102H222" stroke="#7E22CE" stroke-width="3"/>
+<path d="M165 102Q165 150 200 150Q235 150 235 102" fill="none" stroke="#F5D0FE" stroke-width="6"/>
+<rect x="196" y="150" width="8" height="38" fill="#F5D0FE"/><rect x="170" y="188" width="60" height="8" rx="4" fill="#F5D0FE"/>
+<g fill="#FBCFE8" stroke="#FBCFE8" stroke-width="4"><circle cx="80" cy="150" r="10"/><path d="M90 150V95l22 8"/><circle cx="300" cy="140" r="10"/><path d="M310 140V85l22 8"/></g>
+<polygon points="330,30 335,44 350,44 338,53 343,68 330,59 317,68 322,53 310,44 325,44" fill="#FDE68A"/>
+<polygon points="70,40 73,48 82,48 75,53 78,62 70,57 62,62 65,53 58,48 67,48" fill="#FDE68A"/>
+<text x="200" y="226" text-anchor="middle" font-family="Arial" font-size="18" fill="#F5D0FE">POP</text></svg>
